@@ -1,0 +1,65 @@
+{
+  "timestamp": "2026-04-20T22:43:21.786333Z",
+  "scene": {
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.8887,
+        "distance": "medium"
+      }
+    ],
+    "faces": [
+      {
+        "name": "Unknown",
+        "confidence": 0.0662
+      }
+    ],
+    "text": [
+      {
+        "text": "walk",
+        "confidence": 0.998
+      },
+      {
+        "text": "50%",
+        "confidence": 0.973
+      },
+      {
+        "text": "sale",
+        "confidence": 0.8529
+      },
+      {
+        "text": "salf",
+        "confidence": 0.8008
+      },
+      {
+        "text": "gim",
+        "confidence": 0.7715
+      },
+      {
+        "text": "tù 27/10/2016",
+        "confidence": 0.6619
+      },
+      {
+        "text": "m | d",
+        "confidence": 0.4362
+      },
+      {
+        "text": "skechers",
+        "confidence": 0.4125
+      },
+      {
+        "text": "m / d",
+        "confidence": 0.3676
+      },
+      {
+        "text": "mdid",
+        "confidence": 0.3673
+      },
+      {
+        "text": "11 27/10/2016",
+        "confidence": 0.3661
+      }
+    ]
+  },
+  "narration": "Personne à proximité, attention. Vous êtes près d'un magasin avec des affiches de vente et des chaussures Skechers."
+}

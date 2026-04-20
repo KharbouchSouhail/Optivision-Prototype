@@ -1,0 +1,21 @@
+# == Vision ===================================================================
+ultralytics>=8.2.0          # YOLOv8 object detection
+deepface>=0.0.93            # Reconnaissance faciale (remplace InsightFace)
+tf-keras>=2.16.0            # Backend Keras requis par DeepFace sur TF2
+easyocr>=1.7.1              # OCR multi-langues
+opencv-python>=4.9.0        # lecture / traitement d'images
+numpy>=1.26.0,<2.0.0        # IMPORTANT : numpy 2.x incompatible avec deepface/easyocr
+onnxruntime>=1.18.0         # runtime CPU pour certains modeles DeepFace
+
+# == LLM ======================================================================
+groq>=0.9.0                 # SDK Groq (LLaMA 3.1 70B)
+
+# == Audio ====================================================================
+gTTS>=2.5.0                 # text-to-speech -> MP3
+
+# == Config ===================================================================
+python-dotenv>=1.0.0        # chargement du .env
+
+# == Note =====================================================================
+# asyncio est inclus dans la stdlib Python 3.10+, pas besoin de l'installer.
+# insightface a ete remplace par deepface (zero compilation sur Windows).
