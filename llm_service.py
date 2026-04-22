@@ -8,6 +8,12 @@ import logging
 import os
 from typing import Any
 
+from dotenv import load_dotenv
+from pathlib import Path
+load_dotenv(dotenv_path=Path(__file__).parent / ".env", override=True)
+api_key = os.getenv("GROQ_API_KEY", "")
+
+
 logger = logging.getLogger(__name__)
 
 # Modele Groq recommande (verifier disponibilite sur https://console.groq.com)
@@ -42,6 +48,7 @@ def _build_prompt(scene: dict[str, Any]) -> str:
 SYSTEM_PROMPT = """Tu es un assistant audio pour personnes malvoyantes.
 Regles strictes :
 - Reponse UNIQUEMENT en francais
+
 - STRICTEMENT moins de 50 mots
 - Commence par les obstacles ou elements proches (securite en premier)
 - Langage naturel et fluide, comme une voix humaine bienveillante

@@ -1,1 +1,5 @@
+.venv/
+venv/
+
+# On ignore absolument le fichier des secrets
 .env

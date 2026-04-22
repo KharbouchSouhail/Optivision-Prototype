@@ -20,12 +20,14 @@ import logging
 import sys
 import time
 from datetime import datetime
-from pathlib import Path
+
 from typing import Any
 
-# Chargement des variables d'environnement depuis .env
 from dotenv import load_dotenv
-load_dotenv()
+from pathlib import Path
+
+# Cherche .env dans le dossier du script, peu importe d'où on lance
+load_dotenv(dotenv_path=Path(__file__).parent / ".env")
 
 from ai_modules import detect_objects, recognize_faces, read_text
 from llm_service  import generate_narration

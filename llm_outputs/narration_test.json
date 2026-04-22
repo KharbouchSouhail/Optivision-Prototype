@@ -1,20 +1,25 @@
 {
-  "timestamp": "2026-04-20T23:07:51.944940Z",
+  "timestamp": "2026-04-22T07:58:12.830010Z",
   "scene": {
     "objects": [
       {
-        "label": "person",
-        "confidence": 0.9444,
+        "label": "car",
+        "confidence": 0.9247,
         "distance": "near"
+      },
+      {
+        "label": "car",
+        "confidence": 0.8759,
+        "distance": "medium"
       }
     ],
     "faces": [
       {
-        "name": "Unknown",
-        "confidence": 0.1686
+        "name": "rolando",
+        "confidence": 0.9117
       }
     ],
     "text": []
   },
-  "narration": "Il y a quelqu'un près de toi, mais je ne peux pas te dire qui c'est. Tu es dans un espace sans texte visible."
+  "narration": "Attention une voiture est proche il y a aussi une autre voiture un peu plus loin Rolando est la"
 }
