@@ -1,25 +1,31 @@
 {
-  "timestamp": "2026-04-22T07:58:12.830010Z",
+  "timestamp": "2026-04-22T08:43:16.132650Z",
   "scene": {
-    "objects": [
-      {
-        "label": "car",
-        "confidence": 0.9247,
-        "distance": "near"
-      },
-      {
-        "label": "car",
-        "confidence": 0.8759,
-        "distance": "medium"
-      }
-    ],
+    "objects": [],
     "faces": [
       {
         "name": "rolando",
-        "confidence": 0.9117
+        "confidence": 0.9124
       }
     ],
-    "text": []
+    "text": [
+      {
+        "text": "promenade",
+        "confidence": 0.9999
+      },
+      {
+        "text": "parking",
+        "confidence": 0.9999
+      },
+      {
+        "text": "p",
+        "confidence": 0.8196
+      },
+      {
+        "text": "9",
+        "confidence": 0.462
+      }
+    ]
   },
-  "narration": "Attention une voiture est proche il y a aussi une autre voiture un peu plus loin Rolando est la"
+  "narration": "Rien devant toi, Rolando est présent, un panneau indique une promenade et un parking"
 }
